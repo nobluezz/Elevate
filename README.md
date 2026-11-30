@@ -8,13 +8,13 @@ DWG to render. Elevate is a desktop app for Mac and Windows that turns AutoCAD a
 
 ## Download
 
-Version 0.1.0
+Version 0.2.0
 
 | Your computer | Download |
 |---|---|
-| Mac with Apple Silicon (M1 or newer) | [Elevate-0.1.0-mac-arm64.dmg](https://github.com/nobluezz/Elevate/releases/download/v0.1.0/Elevate-0.1.0-mac-arm64.dmg) |
-| Mac with an Intel processor | [Elevate-0.1.0-mac-x64.dmg](https://github.com/nobluezz/Elevate/releases/download/v0.1.0/Elevate-0.1.0-mac-x64.dmg) |
-| Windows 10 or 11 | [Elevate-0.1.0-Windows-Setup.exe](https://github.com/nobluezz/Elevate/releases/download/v0.1.0/Elevate-0.1.0-Windows-Setup.exe) |
+| Mac with Apple Silicon (M1 or newer) | [Elevate-0.2.0-mac-arm64.dmg](https://github.com/nobluezz/Elevate/releases/download/v0.2.0/Elevate-0.2.0-mac-arm64.dmg) |
+| Mac with an Intel processor | [Elevate-0.2.0-mac-x64.dmg](https://github.com/nobluezz/Elevate/releases/download/v0.2.0/Elevate-0.2.0-mac-x64.dmg) |
+| Windows 10 or 11 | [Elevate-0.2.0-Windows-Setup.exe](https://github.com/nobluezz/Elevate/releases/download/v0.2.0/Elevate-0.2.0-Windows-Setup.exe) |
 
 Not sure which Mac you have? Choose Apple menu → About This Mac. *Chip* means Apple Silicon, *Processor* means Intel. Elevate needs macOS 14 Sonoma or newer.
 
